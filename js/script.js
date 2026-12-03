@@ -107,7 +107,7 @@ const books = [
 
     {
         title: "English Kids Starters 1",
-        level: "Starter",
+        level: "Level 1",
         language: "English",
         languageKey: "english",
         programme: "Kids",
@@ -118,8 +118,8 @@ const books = [
 
 
     {
-        title: "English Kids Level 1",
-        level: "Level 1",
+        title: "English Kids Starters 2",
+        level: "Level 2",
         language: "English",
         languageKey: "english",
         programme: "Kids",
@@ -128,7 +128,16 @@ const books = [
         url: "https://kbx2.vercel.app"
     },
 
-
+{
+        title: "English Kids Level 3",
+        level: "Level 3",
+        language: "English",
+        languageKey: "english",
+        programme: "Kids",
+        programmeKey: "kids",
+        cover: "images/books/kids-movers3.jpg",
+        url: "https://kids-box-3.vercel.app/"
+    },
     /* ======================================================
        ENGLISH — TEENS
     ====================================================== */
